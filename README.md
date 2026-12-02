@@ -5,7 +5,7 @@
 <h1 align="center">Gustavo Vicente Cardoso</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=FFBD2E&center=true&vCenter=true&width=720&lines=Dev+Estudante+%7C+HTML%2C+CSS+e+JavaScript;DC+El%C3%A9trica+Residencial%3A+landing+page;DC+Gestor%3A+organiza%C3%A7%C3%A3o+pensada+para+mobile" alt="Dev estudante; HTML, CSS e JavaScript; projetos DC Elétrica Residencial e DC Gestor" />
+  <img src="./assets/typing.svg" alt="Dev estudante; HTML, CSS e JavaScript; projetos DC Elétrica Residencial, DC Gestor e GVC OS" width="720" />
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ Estudo **HTML5, CSS3, Tailwind CSS e JavaScript** e vou ampliando o que consigo 
 ## 🧰 Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js&theme=dark" alt="HTML5, CSS3, Tailwind CSS e JavaScript" />
+  <img src="./assets/tecnologias.svg" alt="HTML5, CSS3, Tailwind CSS e JavaScript" width="560" />
 </p>
 
 ---
@@ -62,27 +62,10 @@ Estudo **HTML5, CSS3, Tailwind CSS e JavaScript** e vou ampliando o que consigo 
 
 ---
 
-## 📊 GitHub Stats & Top Languages
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gustavocardosotec&show_icons=true&rank_icon=github&hide_border=true&bg_color=0c1428&title_color=FFBD2E&text_color=E7EBF3&icon_color=FFBD2E" alt="Estatísticas do GitHub de Gustavo" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gustavocardosotec&layout=compact&langs_count=6&hide_border=true&bg_color=0c1428&title_color=FFBD2E&text_color=E7EBF3" alt="Linguagens mais usadas nos repositórios públicos" />
-</p>
-
----
-
 ## 🔥 Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=gustavocardosotec&theme=transparent&hide_border=true&background=0C1428&ring=FFBD2E&fire=F04B20&currStreakLabel=FFBD2E&sideLabels=E7EBF3&dates=9AA8BD" alt="Sequência de contribuições no GitHub" />
-</p>
-
----
-
-## 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gustavocardosotec&bg_color=0c1428&color=e7ebf3&line=ffbd2e&point=f04b20&area=true&area_color=ffbd2e&hide_border=true" alt="Gráfico de atividade no GitHub" width="100%" />
 </p>
 
 ---
