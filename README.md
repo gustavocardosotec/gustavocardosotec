@@ -52,6 +52,14 @@ Estudo **HTML5, CSS3, Tailwind CSS e JavaScript** e vou ampliando o que consigo 
   <a href="https://github.com/gustavocardosotec/DC-Gestor"><img src="./assets/button-repository.png" alt="Abrir o repositório do DC Gestor" /></a>
 </p>
 
+<p align="center">
+  <img src="./assets/card-gvc-os.png" alt="GVC OS: sistema Linux leve e minimalista baseado no Debian, com desktop Wayland e apps próprios GVC WORK." width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/gustavocardosotec/GVC-OS"><img src="./assets/button-repository.png" alt="Abrir o repositório do GVC OS" /></a>
+</p>
+
 ---
 
 ## 📊 GitHub Stats & Top Languages
