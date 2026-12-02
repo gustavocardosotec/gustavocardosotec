@@ -27,7 +27,7 @@ Estudo **HTML5, CSS3, Tailwind CSS e JavaScript** e vou ampliando o que consigo 
 ## 🧰 Tecnologias
 
 <p align="center">
-  <img src="./assets/tecnologias.svg" alt="HTML5, CSS3, Tailwind CSS e JavaScript" width="560" />
+  <img src="./assets/tecnologias.png" alt="HTML5, CSS3, Tailwind CSS e JavaScript" width="560" />
 </p>
 
 ---
